@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Shubham Chouksey</h1>
-<h3 align="center">I am currently working as an Associate Technical Consultant in Perficient</h3>
+<h3 align="center">I am currently working as a .NET Full Stack Developer</h3>
 
 - 🔭 I’m currently working on **Internal Project of Perficient - .NET Backend Developer.**
 
